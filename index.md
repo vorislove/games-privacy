@@ -2,3 +2,4 @@
 
 - [Судоку](sudoku)
 - [Словоплёт](slovoplet)
+- [Тайнослов](taynoslov)
